@@ -1,0 +1,23 @@
+[project]
+name = "functional-gradient-free-descent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "flax>=0.12.7",
+    "icecream>=2.2.0",
+    "jax>=0.10.0",
+    "jaxtyping>=0.3.9",
+    "matplotlib>=3.10.9",
+    "optax>=0.2.8",
+    "optuna>=4.8.0",
+    "plotly>=6.7.0",
+    "quadax>=0.2.13",
+    "tqdm>=4.67.3",
+]
+
+[project.optional-dependencies]
+cuda12 = [
+    "jax[cuda12]",
+]
